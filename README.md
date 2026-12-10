@@ -6,7 +6,7 @@ Google Apps Script（GAS）のスクリプト集です。スクリプトごと�
 
 | フォルダ | 内容 |
 |---|---|
-| （まだありません） | |
+| [sales-summary-dashboard](sales-summary-dashboard/) | 売上データを月ごとに集計してサマリーと棒グラフを作成（毎朝9時に自動実行） |
 
 ## 準備（最初の1回だけ）
 
