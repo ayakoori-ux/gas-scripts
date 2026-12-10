@@ -1,0 +1,15 @@
+# clasp のログイン情報（認証トークン）はコミットしない
+.clasprc.json
+
+# 秘密情報
+.env
+.env.*
+
+# Node.js
+node_modules/
+
+# ログ・OS・エディタ
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
