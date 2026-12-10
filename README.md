@@ -7,6 +7,7 @@ Google Apps Script（GAS）のスクリプト集です。スクリプトごと�
 | フォルダ | 内容 |
 |---|---|
 | [sales-summary-dashboard](sales-summary-dashboard/) | 売上データを月ごとに集計してサマリーと棒グラフを作成（毎朝9時に自動実行） |
+| [email-classifier](email-classifier/) | 「要処理」ラベルのメールを Claude で分類・要約し、シート記録と Slack 通知（5分おきに自動実行） |
 
 ## 準備（最初の1回だけ）
 
